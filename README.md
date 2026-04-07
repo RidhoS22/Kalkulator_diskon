@@ -112,19 +112,19 @@ dart test
 ```
 ========== KALKULATOR DISKON ==========
 
--- Type 1: Without Parameter & Without Return --
+-- Type 1 — Tanpa Parameter & Tanpa Return --
 Program Kalkulator Diskon
 Masukkan harga asli dan persentase diskon untuk menghitung harga akhir.
 
--- Type 2: Without Parameter & With Return --
+-- Type 2 — Tanpa Parameter & Dengan Return --
 Harga setelah diskon default: Rp 90000
 
--- Type 3: With Parameter & Without Return --
+-- Type 3 — Dengan Parameter & Tanpa Return --
 Harga asli   : Rp 250000
 Diskon       : 20.0% (Rp 50000)
 Harga akhir  : Rp 200000
 
--- Type 4: With Parameter & With Return --
+-- Type 4 — Dengan Parameter & Dengan Return --
 Harga akhir  : Rp 425000
 ```
 
